@@ -4,7 +4,7 @@ Quality Checks
 ================================================
 Scripts Purpose:
   This scripts performs various quality checks for data consistency, accuracy,
-  and standardization across across silver and bronze schema.
+  and standardization across across silver schema.
 */
 
 -- Quality Checks
